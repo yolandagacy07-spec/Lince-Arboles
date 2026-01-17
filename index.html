@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Árboles Lince</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --verde:#6ba876;
+  --verde-claro:#6fa86f;
+  --crema:#f4f1ec;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI, sans-serif;
+}
+
+body{
+  background:var(--crema);
+  color:#333;
+}
+
+/* HERO */
+header{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+  url("Fondo.jpeg");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:#fff;
+}
+
+header h1{
+  font-size:3rem;
+}
+
+/* NAV */
+nav{
+  background:var(--verde);
+  padding:1rem;
+  text-align:center;
+  position:sticky;
+  top:0;
+}
+
+nav a{
+  color:white;
+  margin:0 1rem;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* SECCIONES */
+section{
+  padding:4rem 10%;
+}
+
+h2{
+  color:var(--verde);
+  font-size:2.2rem;
+}
+
+/* CARDS */
+.contenedor{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:2rem;
+  margin-top:3rem;
+}
+
+.card{
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.contenido{
+  padding:1.5rem;
+}
+
+.boton{
+  display:inline-block;
+  margin-top:1rem;
+  padding:.6rem 1.2rem;
+  background:var(--verde);
+  color:white;
+  text-decoration:none;
+  border-radius:20px;
+  font-size:.9rem;
+}
+
+.boton:hover{
+  background:var(--verde-claro);
+}
+
+/* INFO OCULTA */
+.info-arbol{
+  display:none;
+  background:white;
+  padding:2rem;
+  margin-top:2rem;
+  border-left:6px solid var(--verde);
+  border-radius:10px;
+}
+
+.info-arbol:target{
+  display:block;
+}
+
+.cerrar{
+  display:inline-block;
+  margin-top:1rem;
+  color:var(--verde);
+  font-weight:600;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  background:#1f1f1f;
+  color:#ccc;
+  text-align:center;
+  padding:2rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>FOREST LINCE</h1>
+    <p>Árboles frutales, forestales y maderables</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#frutales">Frutales</a>
+  <a href="#forestales">Forestales</a>
+  <a href="#maderables">Maderables</a>
+</nav>
+
+<!-- FRUTALES -->
+<section id="frutales">
+<h2>Árboles Frutales</h2>
+
+<div class="contenedor">
+
+<div class="card">
+<img src="Durazno.jpeg">
+<div class="contenido">
+<h3>Durazno</h3>
+<a href="#durazno-info" class="boton">Ver más información</a>
+</div>
+</div>
+
+<div class="card">
+<img src="Chavacano.jpeg">
+<div class="contenido">
+<h3>Chabacano</h3>
+<a href="#chabacano-info" class="boton">Ver más información</a>
+</div>
+</div>
+
+<div class="card">
+<img src="pera.jpeg">
+<div class="contenido">
+<h3>Pera</h3>
+<a href="#pera-info" class="boton">Ver más información</a>
+</div>
+</div>
+
+<div class="card">
+<img src="manzana.jpeg">
+<div class="contenido">
+<h3>Manzana</h3>
+<a href="#manzana-info" class="boton">Ver más información</a>
+</div>
+</div>
+
+</div>
+
+<div id="durazno-info" class="info-arbol">
+<h3>Durazno</h3>
+<p>El durazno (Prunus persica) es un árbol frutal de clima templado que produce frutos jugosos y de sabor dulce.
+   Es de tamaño mediano y requiere suelos bien drenados y cuidados constantes. 
+   Su fruto es muy apreciado para consumo fresco y en productos como dulces y conservas, 
+   lo que lo hace importante tanto a nivel familiar como comercial.</p>
+
+<p>Características:</p>
+<p>+Tipo: Árbol frutal</p>
+<p>+Nombre científico: Prunus persica</p>
+<p>+Altura: 3 a 6 metros</p>
+<p>+Clima: Templado</p>
+<p>+Fruto: Dulce y jugoso</p>
+<p>+Uso: Consumo fresco y conservas</p>
+<a href="#frutales" class="cerrar">Cerrar</a>
+</div>
+
+<div id="chabacano-info" class="info-arbol">
+<h3>Chabacano</h3> 
+<p>El chabacano (Prunus armeniaca) es un árbol frutal resistente, adaptable a climas templados y secos.
+   Produce frutos pequeños de color naranja con alto valor nutricional.
+   Es fácil de cultivar y tiene buena productividad, por lo que es común en huertos familiares y plantaciones frutales.</p>
+
+<p>Características:</p>
+<p>+Tipo: Árbol frutal</p>
+<p>+Tipo: Árbol frutal</p>
+<p>+Nombre científico: Prunus armeniaca</p>
+<p>+Altura: 4 a 8 metros</p>
+<p>+Clima: Templado-seco</p>
+<p>+Fruto: Pequeño, color naranja</p>
+<p>+Ventaja: Resistente y fácil de cultivar</p>
+
+<a href="#frutales" class="cerrar">Cerrar</a>
+</div>
+
+<div id="pera-info" class="info-arbol">
+<h3>Pera</h3>
+<p>El peral (Pyrus communis) es un árbol frutal que se adapta bien a climas templados. 
+   Produce peras de sabor dulce y textura suave.
+    Puede alcanzar buena altura y requiere cuidados como poda y riego regular.
+   Su fruto tiene alta demanda comercial y es ampliamente consumido fresco o procesado.</p>
+
+
+<p>Características:</p>
+<p>+Tipo: Árbol frutal</p>
+<p>+Nombre científico: Pyrus communis</p>
+<p>+Altura: 5 a 10 metros</p>
+<p>+Clima: Templado</p>
+<p>+Fruto: Dulce y suave</p>
+<p>+Uso: Consumo y comercialización</p>
+
+<a href="#frutales" class="cerrar">Cerrar</a>
+</div>
+
+<div id="manzana-info" class="info-arbol">
+<h3>Manzana</h3>
+<p>El manzano (Malus domestica) es uno de los árboles frutales más cultivados en el mundo. 
+    Prefiere climas templados a fríos y suelos fértiles. Produce manzanas de diferentes variedades y sabores. 
+    Es un árbol de gran importancia económica, alimenticia y cultural debido a su alto consumo y versatilidad.</p>
+
+<p>Características:</p>
+<p>+Importancia: Alto valor alimenticio y económico</p>
+<p>+Tipo: Árbol frutal</p>
+<p>+Nombre científico: Malus domestica</p>
+<p>+Altura: 4 a 8 metros</p>
+<p>+Clima: Templado-frío</p>
+<p>+Fruto: Variado en color y sabor</p>
+
+<a href="#frutales" class="cerrar">Cerrar</a>
+</div>
+
+</section>
+
+<!-- FORESTALES -->
+<section id="forestales">
+<h2>Árboles Forestales</h2>
+
+<div class="contenedor">
+
+<div class="card">
+<img src="Pino.jpeg">
+<div class="contenido">
+<h3>Pino</h3>
+<a href="#pino-info" class="boton">Ver más información</a>
+</div>
+</div>
+
+<div class="card">
+<img src="ayacahuite1.jpeg">
+<div class="contenido">
+<h3>Ayacahuite</h3>
+<a href="#ayacahuite-info" class="boton">Ver más información</a>
+</div>
+</div>
+
+</div>
+
+<div id="pino-info" class="info-arbol">
+<h3>Pino</h3>
+<p>El pino es un árbol forestal de gran importancia ecológica y económica.
+   Pertenece al género Pinus y se caracteriza por su crecimiento recto, hojas en forma de aguja y alta resistencia a climas fríos y templados.
+    Es ampliamente utilizado en programas de reforestación, ya que ayuda a conservar el suelo, captar carbono y mantener el equilibrio ambiental.
+   Su madera se emplea en construcción, papel y muebles.</p>
+
+<p>Características:</p>
+<p>+Tipo: Árbol forestal</p>
+<p>+Altura: 15 a 40 metros</p>
+<p>+Hojas: En forma de aguja</p>
+<p>+Clima: Templado y frío</p>
+<p>+Crecimiento: Rápido</p>
+<p>+Uso principal: Reforestación y madera</p>
+<p>+Beneficios: Conserva el suelo y produce oxígeno</p>
+
+<a href="#forestales" class="cerrar">Cerrar</a>
+</div>
+
+<div id="ayacahuite-info" class="info-arbol">
+<h3>Ayacahuite</h3>
+<p>El ayacahuite (Pinus ayacahuite) es un pino originario de México que puede alcanzar gran altura.
+   Se distingue por sus largas y suaves acículas y su tronco recto. 
+   Crece en zonas montañosas y húmedas, y cumple un papel fundamental en la conservación de bosques. 
+   Su madera es ligera y se usa en carpintería y construcción, además de ser valioso para la protección de cuencas y suelos.</p>
+
+<p>Características:</p>
+<p>+Tipo: Árbol forestal</p>
+<p>+Nombre científico: Pinus ayacahuite</p>
+<p>+Altura: Hasta 45 metros</p>
+<p>+Hojas: Largas y suaves</p>
+<p>+Clima: Templado-húmedo</p>
+<p>+Uso: Madera ligera y conservación ambiental</p>
+<p>+Origen: México</p>
+<a href="#" class="cerrar">Cerrar</a>
+</div>
+
+</section>
+
+<!-- MADERABLES -->
+<section id="maderables">
+<h2>Árboles Maderables</h2>
+
+<div class="contenedor">
+
+<div class="card">
+<img src="ahuehuete.jpeg">
+<div class="contenido">
+<h3>Ahuehuete</h3>
+<a href="#ahuehuete-info" class="boton">Ver más información</a>
+</div>
+</div>
+
+</div>
+
+<div id="ahuehuete-info" class="info-arbol">
+<h3>Ahuehuete</h3>
+<p>El ahuehuete (Taxodium mucronatum) es el árbol nacional de México y uno de los más longevos del país.
+     Puede vivir cientos o incluso miles de años. Crece principalmente cerca de ríos y zonas con abundante agua.
+      Su madera es resistente y duradera, y tradicionalmente se ha usado en construcción.
+     Además de su valor maderable, tiene gran importancia cultural, histórica y ambiental.</p>
+
+<p>+Características:</p>
+<p>+Tipo: Árbol maderable y ornamental</p>
+<p>+Nombre científico: Taxodium mucronatum</p>
+<p>+Altura: 20 a 40 metros</p>
+<p>+Longevidad: Puede vivir cientos de años</p>
+<p>+Clima: Templado</p>
+<p>+Hábitat: Cerca de ríos y zonas húmedas</p>
+<p>+Importancia: Cultural, histórica y ambiental</p>
+
+<a href="#maderables" class="cerrar">Cerrar</a>
+</div>
+
+</section>
+
+<footer>
+<p>© YOU</p>
+</footer>
+
+</body>
+</html>
